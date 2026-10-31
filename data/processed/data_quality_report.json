@@ -1,0 +1,31 @@
+{
+  "rows_raw": 27800,
+  "rows_clean": 27750,
+  "date_min": "2024-05-18",
+  "date_max": "2025-11-27",
+  "snapshots": 555,
+  "calendar_days": 559,
+  "missing_calendar_days": [
+    "2025-03-14",
+    "2025-03-25",
+    "2025-07-11",
+    "2025-08-13"
+  ],
+  "invalid_position_rows": 0,
+  "null_cells": {},
+  "multi_snapshot_dates": {
+    "2025-03-01": 2
+  },
+  "rows_dropped_extra_snapshot": 50,
+  "duplicate_song_date_rows_dropped": 0,
+  "short_snapshots": [],
+  "zero_popularity_rows": 189,
+  "zero_popularity_unrecoverable_rows": 21,
+  "zero_popularity_tracks_unrecoverable": 19,
+  "artist_name_variants_merged": 1,
+  "duration_outlier_rows": 22,
+  "collaboration_rows": 2563,
+  "distinct_titles": 943,
+  "distinct_tracks": 977,
+  "titles_shared_by_multiple_artists": 33
+}

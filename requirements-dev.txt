@@ -1,0 +1,6 @@
+-r requirements.txt
+# Figures + PDF reports + tests
+matplotlib>=3.8
+reportlab>=4.0
+pillow>=10
+pytest>=8

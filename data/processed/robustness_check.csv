@@ -1,0 +1,13 @@
+Metric,Full data,Excl. takeover tracks
+Tracks in sample,977.0,727.0
+Median days on chart,7.0,7.0
+Share of tracks lasting <=7 days,0.5424769703172978,0.5061898211829436
+Spearman rho: position vs popularity,-0.2514718441711891,-0.2798700109571298
+Explicit share of chart slots,0.4793873873873874,0.463728928133846
+Cliff's delta explicit vs clean: avg popularity,-0.09512463343108502,-0.12323599052880818
+Cliff's delta explicit vs clean: days on chart,-0.065440188172043,-0.03223705140052413
+Cliff's delta single vs album: days on chart,0.2106201220377466,0.1815751093825959
+Cliff's delta single vs album: avg popularity,0.28098776845398943,0.2458443726635937
+Spearman rho: duration vs avg rank,-0.1462824098466979,-0.11932665454907443
+Spearman rho: album size vs days on chart,-0.1731696859060065,-0.17166701893531003
+Top-10 acts' share of chart points (%),41.34654654654655,37.22185032137267

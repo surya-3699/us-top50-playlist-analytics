@@ -1,0 +1,212 @@
+{
+  "kpis": {
+    "Days on Chart (median / mean / max per track)": [
+      7.0,
+      28.40327533265097,
+      536
+    ],
+    "Average Rank (mean of track averages)": 30.04871528379621,
+    "Rank Volatility Index (median, tracks >=7d)": 9.959874618045186,
+    "Popularity Score Trend (first 30d vs last 30d chart avg)": [
+      89.49199999999999,
+      86.14133333333331
+    ],
+    "Artist Dominance Index (top artist %)": [
+      "Taylor Swift",
+      7.5312488959547785
+    ],
+    "Explicit Content Share (rows)": 0.4793873873873874
+  },
+  "rank_dist": {
+    "top10_unique_tracks": 315,
+    "top10_slot_days": 5550,
+    "top10_share_of_top5pct_tracks": 0.36666666666666664,
+    "no1_unique_tracks": 56,
+    "no1_longest_streak_days": {
+      "track": "Not Like Us \u2014 Kendrick Lamar",
+      "days": 27,
+      "start": "2025-07-07",
+      "end": "2025-08-03"
+    }
+  },
+  "movement": {
+    "n_moves": 22656,
+    "share_unchanged": 0.23132944915254236,
+    "share_within_1": 0.4725459039548023,
+    "share_within_3": 0.7232521186440678,
+    "share_jump_10_plus": 0.06651659604519775,
+    "median_abs_move": 2.0,
+    "mean_abs_move": 3.023393361581921,
+    "p95_abs_move": 11.0,
+    "share_climbs": 0.3619791666666667,
+    "share_falls": 0.406691384180791
+  },
+  "entry_exit": {
+    "tracks_complete_life": 877,
+    "entry_median": 23.0,
+    "exit_median": 43.0,
+    "entry_share_below_30": 0.40935005701254273,
+    "exit_share_below_30": 0.8289623717217788,
+    "entry_share_top10": 0.2394526795895097,
+    "exit_share_top10": 0.020524515393386546,
+    "entry_at_50": 0.04104903078677309,
+    "exit_at_50": 0.09464082098061574,
+    "median_days_to_peak": 0.0,
+    "share_peak_on_entry_day": 0.6887115165336374,
+    "share_reentered": 0.2896237172177879,
+    "share_reentered_all": 0.32139201637666326
+  },
+  "daily_summary": {
+    "stale_days": 58,
+    "refresh_events": 14,
+    "median_new_per_day": 2.0,
+    "mean_new_per_day": 3.5345454545454547,
+    "median_churn": 0.04,
+    "median_new_per_day_excl_events": 2.0,
+    "mean_new_per_day_excl_events": 2.958955223880597
+  },
+  "archetypes": {
+    "Evergreen Hit": 50,
+    "Long-run Catalog": 34,
+    "Top-10 Hit": 118,
+    "Chart Regular": 205,
+    "Flash Peak": 134,
+    "Brief Visitor": 436
+  },
+  "song": {
+    "best_vs_days": {
+      "rho": -0.5813861988954155,
+      "p": 2.02812688920877e-89,
+      "n": 977
+    },
+    "avg_vs_days": {
+      "rho": -0.3055617480333711,
+      "p": 1.464370946769124e-22,
+      "n": 977
+    },
+    "quadrants": {
+      "Peak top-10 & long-lived (>=90d)": 63,
+      "Peak top-10 & short-lived (<14d)": 134,
+      "Never top-10 & long-lived (>=90d)": 21,
+      "Never top-10 & short-lived (<14d)": 506
+    },
+    "median_days": 7.0,
+    "mean_days": 28.40327533265097,
+    "share_le7": 0.5424769703172978,
+    "share_ge90": 0.08597748208802457,
+    "share_ge180": 0.03582395087001024
+  },
+  "artist": {
+    "n_acts": 282,
+    "top5_share_pct": 27.326903373962196,
+    "top10_share_pct": 41.34654654654655,
+    "top20_share_pct": 58.221774715892366,
+    "hhi": 255.33825022129264,
+    "acts_with_one_song": 160,
+    "share_acts_with_one_song": 0.5673758865248227
+  },
+  "popularity": {
+    "ramp_first3": 75.85184362505554,
+    "ramp_d7_30": 88.02654792196778,
+    "row_corr": {
+      "rho": -0.2514718441711891,
+      "p": 0.0,
+      "n": 27729
+    },
+    "per_day_corr_mean": -0.2894405916199194,
+    "per_day_corr_min": -0.7174447296276149,
+    "per_day_corr_max": 0.4925682930923343,
+    "kruskal_tiers": {
+      "H": 1698.4778113177777,
+      "p": 0.0
+    },
+    "volatility_vs_pop_std": {
+      "rho": 0.18947678893602765,
+      "p": 1.8878373625245954e-05,
+      "n": 503
+    },
+    "avg_rank_vs_avg_pop": {
+      "rho": -0.176709669791278,
+      "p": 3.6773712113422876e-08,
+      "n": 958
+    },
+    "mean_slope": 0.19750139120222368,
+    "share_rising": 0.7210682492581603,
+    "n_slope": 337,
+    "tier_table": [
+      {
+        "tier": "Top 10",
+        "count": 5549,
+        "mean": 90.7461704812,
+        "median": 93.0,
+        "std": 8.6506251167,
+        "min": 3.0,
+        "q25": 87.0
+      },
+      {
+        "tier": "Top 11-20",
+        "count": 5550,
+        "mean": 88.4245045045,
+        "median": 89.0,
+        "std": 7.5858261874,
+        "min": 25.0,
+        "q25": 86.0
+      },
+      {
+        "tier": "Top 21-50",
+        "count": 16630,
+        "mean": 87.30538184,
+        "median": 88.0,
+        "std": 7.0428504199,
+        "min": 8.0,
+        "q25": 85.0
+      }
+    ]
+  },
+  "album_drops": {
+    "n_events": 37,
+    "tracks_in_events": 447,
+    "share_of_entering_tracks": 0.48220064724919093,
+    "median_days_drop_tracks": 6.0,
+    "median_days_other": 8.0,
+    "share_le7_drop": 0.6442953020134228,
+    "share_le7_other": 0.4979166666666667,
+    "share_top10_entry_drop": 0.3512304250559284,
+    "avg_pop_drop": 76.41532768638749,
+    "avg_pop_other": 80.21205429888171,
+    "mean_total_tracks_drop": 18.76510067114094,
+    "mean_total_tracks_other": 9.352083333333333,
+    "mw_days_p": 0.00011868513742756749
+  },
+  "quality": {
+    "rows_raw": 27800,
+    "rows_clean": 27750,
+    "date_min": "2024-05-18",
+    "date_max": "2025-11-27",
+    "snapshots": 555,
+    "calendar_days": 559,
+    "missing_calendar_days": [
+      "2025-03-14",
+      "2025-03-25",
+      "2025-07-11",
+      "2025-08-13"
+    ],
+    "invalid_position_rows": 0,
+    "null_cells": {},
+    "multi_snapshot_dates": {
+      "2025-03-01": 2
+    },
+    "rows_dropped_extra_snapshot": 50,
+    "duplicate_song_date_rows_dropped": 0,
+    "short_snapshots": [],
+    "zero_popularity_rows": 189,
+    "zero_popularity_unrecoverable_rows": 21,
+    "zero_popularity_tracks_unrecoverable": 19,
+    "artist_name_variants_merged": 1,
+    "duration_outlier_rows": 22,
+    "collaboration_rows": 2563,
+    "distinct_titles": 943,
+    "distinct_tracks": 977,
+    "titles_shared_by_multiple_artists": 33
+  }
+}
