@@ -10,7 +10,7 @@
 ![Tests](https://img.shields.io/badge/tests-28%20passing-2ea44f)
 ![Status](https://img.shields.io/badge/status-complete-2f5d9e)
 
-[**Live Dashboard**](https://playlist-analytics.streamlit.app) · [**Research Paper (PDF)**](reports/research_paper.pdf) · [**Executive Summary (PDF)**](reports/executive_summary.pdf) · [**Methodology**](docs/METHODOLOGY.md)
+[**Live Dashboard**](https://playlist-analytics.streamlit.app/) · [**Research Paper (PDF)**](reports/research_paper.pdf) · [**Executive Summary (PDF)**](reports/executive_summary.pdf) · [**Methodology**](docs/METHODOLOGY.md)
 
 </div>
 
@@ -220,9 +220,9 @@ A GitHub Actions workflow (`.github/workflows/ci.yml`) runs the suite on every p
 
 <div align="center">
 
-Built by **SURYA KRISHNA.MADDULA** · BCA  · B.V. Raju College, Bhimavaram
+Built by **Surya Krishna Maddula** · BCA · B.V. Raju College, Bhimavaram  
 Project completed as part of the **Unified Mentor** data analytics programme
 
-[GitHub](https://github.com/surya-3699) · [Live Dashboard](https://playlist-analytics.streamlit.app)
+[GitHub](https://github.com/surya-3699) · [Live Dashboard](https://playlist-analytics.streamlit.app/)
 
 </div>
