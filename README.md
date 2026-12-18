@@ -220,8 +220,7 @@ A GitHub Actions workflow (`.github/workflows/ci.yml`) runs the suite on every p
 
 <div align="center">
 
-Built by **Surya Krishna Maddula** · BCA · B.V. Raju College, Bhimavaram  
-Project completed as part of the **Unified Mentor** data analytics programme
+Built by **Surya Krishna Maddula & Rishika Neelathi** · BCA · B.V. Raju College, Bhimavaram  
 
 [GitHub](https://github.com/surya-3699) · [Live Dashboard](https://playlist-analytics.streamlit.app/)
 
